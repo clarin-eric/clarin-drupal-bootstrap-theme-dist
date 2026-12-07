@@ -14298,7 +14298,7 @@ div.node--type-news:not(.node--view-mode-search-result) {
     padding-right: 2.1875rem;
   }
 }
-.view-upcoming-events .field--name-field-date-range {
+.view-upcoming-events .field--name-field-date-range .field--name-field-event-date {
   max-width: 250px;
 }
 .view-upcoming-events .datetime {
